@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+  <title>구좌읍 연구원 위촉</title>
+
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <style>
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: #eee;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      
+      <div class="swiper-slide">
+        <div class="inner">
+          <img id="mainImg" src="./images/ys_yes.PNG" data-aos="fade" data-aos-duration="5000">
+         </div>
+
+    <style>
+      .main {
+        width: 90vw;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .animation span {
+        position: relative;
+        font-size: 30px;
+        font-weight: 600;
+        color: #444;
+      }
+
+      .animation .two_text {
+        color: #004265;
+      }
+
+      .two_text:before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background-color: #fff;
+        border-left: 2px solid #000;
+        animation: animate 3s steps(5) infinite;
+      }
+
+/*2페이지 버튼*/
+.btn-wrap {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+}
+
+/* 공통 버튼 */
+.btn-wrap button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+
+  /* 모바일 핵심 */
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* 네 버튼 */
+#yesBtn {
+  background: linear-gradient(135deg, #004265, #0077a3);
+  color: #fff;
+}
+
+/* 아니오 버튼 */
+#noBtn {
+  background: #f2f2f2;
+  color: #444;
+}
+
+/* 👇 터치 시 반응 */
+.btn-wrap button:active {
+  transform: scale(0.93);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+/**/
+      
+      @keyframes animate {
+
+        40%,
+        60% {
+          left: calc(100% + 1px);
+        }
+
+        100% {
+          left: 0%;
+        }
+      }
+
+      .tit {
+        text-align: center;
+      }
+
+      .mySwiper .swiper-slide p {
+        line-height: 1.5;
+      }
+
+      .mySwiper .swiper-slide .inner {
+        padding: 0 15px;
+        display: flex;
+         flex-direction: column; /* 👈 이거 추가 */
+         align-items: center; /* 가운데 정렬 (선택) */
+      }
+
+      .mySwiper .swiper-slide .inner img {
+        width: 100%;
+      }
+
+      .mySwiper .swiper-slide .inner ul li {
+        list-style: none;
+        font-size: 15px;
+        text-align: left;
+        word-break: keep-all;
+        line-height: 1.9;
+        color: #444;
+      }
+
+      .mySwiper .swiper-slide .inner ul li span {
+        font-weight: 600;
+        color: #004265;
+      }
+
+      .mySwiper .bg {
+        position: relative;
+        background: url('./images/btn_01.jpg') center;
+        background-size: cover;
+      }
+
+      .mySwiper .bg a {
+        position: absolute;
+        width: 250px;
+        height: 250px;
+        top: 22%;
+      }
+
+      .mySwiper .bg p {
+        background: #fff;
+        padding: 6px 8px;
+        font-size: 12px;
+        border: 1px solid #555;
+        border-radius: 50px;
+      }
+
+      #resultImg {
+         display: none;
+          width: 100%;
+         margin-top: 20px;
+      }
+       #resultWrap {
+       display: none;
+        text-align: center;
+        }
+        #resultText {
+       display: none;
+        }
+    </style>
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        pagination: {
+          el: ".swiper-pagination",
+          dynamicBullets: true,
+        },
+      });
+
+      const two_text = document.querySelector(".two_text");
+      const textmain = () => {
+        setTimeout(() => {
+          two_text.textContent = "새로운 시작을 축하드립니다 👉";
+        }, 0);
+      }
+      textmain();
+      setInterval(textmain, 9000);
+    </script>
+    <script>
+      AOS.init();
+    </script>
+    
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const yesBtn = document.getElementById("yesBtn");
+  const noBtn = document.getElementById("noBtn");
+  const mainImg = document.getElementById("mainImg");
+  const resultImg = document.getElementById("resultImg");
+  const btnWrap = document.querySelector(".btn-wrap");
+  const resultWrap = document.getElementById("resultWrap");
+  const resultText = document.getElementById("resultText");
+
+  yesBtn.addEventListener("click", () => {
+    mainImg.style.display = "none";
+    resultImg.style.display = "block";
+    btnWrap.style.display = "none"; // 이제 정상 작동
+    resultText.style.display = "block"; // 👈 이거 추가
+  });
+
+  noBtn.addEventListener("click", () => {
+    window.location.href = "https://jeongearth.github.io/ysurc_main";
+  });
+});
+</script>
+
+</body>
+
+</html>
